@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Auto Rotation</string>
+    <string name="title_activity_main">Setting</string>
+    <string name="my_default_tile_label">Auto Rotation</string>
+    <string name="readme0">本软件用于代替系统本身的自动旋转,可以定义与重力传感器偏转的任意方向</string>
+    <string name="allstart">初始化</string>
+    <string name="readme1">点击初始化后选择偏转方向即可开始使用</string>
+    <string name="unknown">unknown</string>
+    <string name="rotate_0">偏转0</string>
+    <string name="rotate_1">偏转1</string>
+    <string name="rotate_2">偏转2</string>
+    <string name="rotate_3">偏转3</string>
+</resources>

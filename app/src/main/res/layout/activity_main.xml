@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.MainActivity">
+
+    <com.google.android.material.navigationrail.NavigationRailView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp"
+            android:text="@string/readme0"
+            android:textColor="@color/readme"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/readme1"
+            android:textColor="@color/readme"
+            android:layout_marginTop="140dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:textSize="18sp"/>
+
+        <Button
+            android:id="@+id/allstart"
+            android:layout_width="160dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="275dp"
+            android:text="@string/allstart"
+            android:textSize="20sp"
+            tools:ignore="InvalidId" />
+        <Button
+            android:id="@+id/auto0"
+            android:layout_width="135dp"
+            android:layout_height="55dp"
+            android:layout_marginStart="50dp"
+            android:layout_marginTop="360dp"
+            android:layout_gravity="left"
+            android:text="@string/rotate_0"
+            android:textSize="20sp"
+            tools:ignore="InvalidId,RtlHardcoded" />
+        <Button
+            android:id="@+id/auto1"
+            android:layout_width="135dp"
+            android:layout_height="55dp"
+            android:layout_marginEnd="50dp"
+            android:layout_gravity="right"
+            android:layout_marginTop="360dp"
+            android:text="@string/rotate_1"
+            android:textSize="20sp"
+            tools:ignore="InvalidId,RtlHardcoded" />
+        <Button
+            android:id="@+id/auto2"
+            android:layout_width="135dp"
+            android:layout_height="55dp"
+            android:layout_gravity="left"
+            android:layout_marginTop="425dp"
+            android:layout_marginStart="50dp"
+            android:text="@string/rotate_2"
+            android:textSize="20sp"
+            tools:ignore="InvalidId,RtlHardcoded" />
+        <Button
+            android:id="@+id/auto3"
+            android:layout_width="135dp"
+            android:layout_height="55dp"
+            android:layout_gravity="right"
+            android:layout_marginTop="425dp"
+            android:layout_marginEnd="50dp"
+            android:text="@string/rotate_3"
+            android:textSize="20sp"
+            tools:ignore="InvalidId,RtlHardcoded" />
+
+    </com.google.android.material.navigationrail.NavigationRailView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
